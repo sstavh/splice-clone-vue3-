@@ -1,0 +1,10 @@
+.heading-top {
+    color: var(--primary-color-link);
+    font-size: var(--font-size-link);
+    padding-bottom: 5px;
+}
+
+.text-sub {
+    width: 374px;
+    padding-bottom: 10px;
+}

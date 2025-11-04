@@ -1,0 +1,68 @@
+@import './variables.css';
+@import './basis.css';
+@import './singl-styls.css';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: var(--font-main);
+    font-size: var(--font-size-main);
+    background-color: var(--primary-color-bg);
+    color: var( --primary-color-tetxt);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  /* === 📦 Контейнер === */
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  /* === 🔗 Посилання === */
+  a {
+    color: var(  --primary-color-link);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  a:hover {
+   color: var( --primary-color-tetxt);
+  }
+  
+  /* === 🧭 Заголовки === */
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+    color: var( --primary-color-tetxt);
+  }
+  
+  p {
+    color: var( --primary-color-tetxt);
+  }
+  
+
+  @media (max-width: 768px) {
+    .container {
+      max-width: 100%;
+      padding: 0 0.75rem;
+    }
+  
+    h1 {
+      font-size: 1.8rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+    }
+    p {
+      font-size: 0.95rem;
+    }
+  }

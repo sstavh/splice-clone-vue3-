@@ -1,0 +1,21 @@
+:root{
+    --primary-color-bg: #121214;
+    --primary-color-tetxt:#FFFFFF;
+    --primary-color-button:#0033FF;
+    --primary-color-button-hover: #1a66ff;
+    --primary-color-link:#A6A8AD;
+    --primary-color-cards:#F8F8F8;
+
+
+    --font-size-main: 1rem;/* 16 */
+    --font-size-titleSec: 1.75rem;/* 28 */
+    --font-size-link: 0.75rem;/* 12 */
+    --font-size-titleHero: 4.5rem;/* Hiro */
+    --font-size-kards:1.25rem;/* 20 */
+
+
+    --font-main: 'Roboto', sans-serif;
+
+    --padding-size-basis: 0.8rem 1.5rem;
+
+}
